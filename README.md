@@ -2,7 +2,7 @@
 
 ```sh
 brew tap botherbox/tap
-brew install --cask lattice
+brew install --cask botherbox/tap/lattice
 ```
 
 ## Casks
